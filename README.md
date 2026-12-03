@@ -51,6 +51,6 @@ See [`docs/CODE_WALKTHROUGH_AR.md`](docs/CODE_WALKTHROUGH_AR.md) for a short Ara
 ## Team and contributions
 
 - [Amr Alzahrani](https://github.com/amrinthehouse): focused on machine-learning experiments for short-term queue forecasting.
-- [Suliman](https://github.com/sulimaniscoding): focused on SUMO traffic simulation.
+- [Suliman Hurieb](https://github.com/sulimaniscoding): Developed the SUMO simulation for campus gate traffic, from modeling vehicle demand with synthetic class schedules to testing gate-routing scenarios.
 
 The Random Forest and XGBoost results are based on simulated queues. They describe model performance in the experiment, not accuracy on measured campus traffic.

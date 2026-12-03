@@ -46,3 +46,11 @@ On the reported test split, **Persistence had the lowest MAE (1.541)**, while **
 See [`docs/CODE_WALKTHROUGH_AR.md`](docs/CODE_WALKTHROUGH_AR.md) for a short Arabic walkthrough and [`ORIGINAL_SOURCE_HASHES.txt`](ORIGINAL_SOURCE_HASHES.txt) for the source-file hashes.
 
 **Access:** This separate repository is intended to be shared with the course instructor. If made **Public**, anyone with the link can view these selected files; the original research repository remains private.
+
+
+## Team and contributions
+
+- [Amr Alzahrani](https://github.com/amrinthehouse): focused on machine-learning experiments for short-term queue forecasting.
+- [Suliman](https://github.com/sulimaniscoding): focused on SUMO traffic simulation.
+
+The Random Forest and XGBoost results are based on simulated queues. They describe model performance in the experiment, not accuracy on measured campus traffic.
